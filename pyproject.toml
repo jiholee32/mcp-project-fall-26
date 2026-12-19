@@ -8,7 +8,10 @@ version = "0.1.0"
 description = "AI @ UCI MCP project: build an email MCP server step by step."
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = ["mcp[cli]==2.3.0", "python-dotenv==1.2.4"]
+dependencies = ["mcp[cli]==2.3.0", "python-dotenv==1.2.4", "google-genai==2.31.0"]
+
+[project.scripts]
+email-harness = "email_harness.__main__:main"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/email_mcp"]
+packages = ["src/email_mcp", "src/email_harness"]

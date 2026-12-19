@@ -1,0 +1,1 @@
+"""Gemini agent harness for exploring the project's email MCP tools."""
