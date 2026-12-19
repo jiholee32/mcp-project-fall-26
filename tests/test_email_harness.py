@@ -19,7 +19,7 @@ def text_response(text):
     """A fake Gemini response with text and no function calls."""
     content = SimpleNamespace(parts=[SimpleNamespace(function_call=None)])
     candidate = SimpleNamespace(content=content)
-    return SimpleNamespace(candidates=[candidate], text=text)
+    return SimpleNamespace(candidates=[candidate], text=text) #mimic the gemini response
 
 
 def function_call_response(*calls):
